@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpireAfterLeak", "ExpireAfterLeak.csproj", "{63402B71-CE9C-85BB-E5A8-31A19702D584}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63402B71-CE9C-85BB-E5A8-31A19702D584}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63402B71-CE9C-85BB-E5A8-31A19702D584}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63402B71-CE9C-85BB-E5A8-31A19702D584}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63402B71-CE9C-85BB-E5A8-31A19702D584}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {810C2241-D70B-4EC0-B1CC-67F4650B3A04}
+	EndGlobalSection
+EndGlobal
